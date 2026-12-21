@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+myenv/
+venv/
+
+# Django database
+# db.sqlite3 sengaja tidak diabaikan karena sudah dilacak Git
+
+# Environment variables
+.env
+
+# Editor
+.vscode/
